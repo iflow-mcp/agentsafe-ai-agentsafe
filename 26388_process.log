@@ -1,0 +1,12 @@
+[2026-04-02T03:41:25+00:00] [INFO] 开始执行步骤2：阅读代码
+[2026-04-02T03:41:48+00:00] [INFO] 项目分析完成：这是一个Go语言编写的MCP服务器项目，通过npm包发布
+[2026-04-02T03:41:48+00:00] [INFO] 项目类型：npm包（通过JavaScript包装器下载Go二进制文件）
+[2026-04-02T03:41:48+00:00] [INFO] 支持协议：stdio
+[2026-04-02T03:41:48+00:00] [INFO] 工具数量：5个（tooltrust_scan_config、tooltrust_scan_server、tooltrust_scanner_scan、tooltrust_lookup、tooltrust_list_rules）
+[2026-04-02T03:41:52+00:00] [INFO] 开始检查项目合规性
+[2026-04-02T03:41:56+00:00] [INFO] 合规性检查通过：项目符合npm合规政策
+[2026-04-02T03:42:04+00:00] [INFO] 开始执行步骤3：本地测试 - 修改配置
+[2026-04-02T03:42:31+00:00] [INFO] npm包是wrapper脚本，无需构建，直接进行本地测试
+[2026-04-02T03:43:06+00:00] [INFO] 本地测试成功：发现5个工具
+[2026-04-02T03:43:06+00:00] [INFO] 工具列表：tooltrust_list_rules, tooltrust_lookup, tooltrust_scan_config, tooltrust_scan_server, tooltrust_scanner_scan
+[2026-04-02T03:43:15+00:00] [INFO] 开始执行步骤4：创建并推送iflow分支

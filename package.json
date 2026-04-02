@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@iflow-mcp/agentsafe-tooltrust": "file:npm/iflow-mcp-agentsafe-tooltrust-1.1.2.tgz"
+  }
+}
